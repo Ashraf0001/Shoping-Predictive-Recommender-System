@@ -1,0 +1,34 @@
+[project]
+name = "shopping-app-ds"
+version = "0.1.0"
+description = "Comprehensive data science project for shopping companion app analysis - demonstrating data engineering, A/B testing, machine learning, and business intelligence"
+readme = "README.md"
+authors = [
+    { name = "Ashraf0001", email = "siddikashraf75@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.1.0",
+    "jupyter>=1.1.1",
+    "matplotlib>=3.10.8",
+    "mkdocs>=1.6.1",
+    "mkdocs-material>=9.7.1",
+    "numpy>=2.4.1",
+    "openpyxl>=3.1.5",
+    "pandas>=2.3.3",
+    "plotly>=6.5.2",
+    "psycopg2-binary>=2.9.11",
+    "pyarrow>=23.0.0",
+    "requests>=2.32.5",
+    "scikit-learn>=1.8.0",
+    "seaborn>=0.13.2",
+    "sqlalchemy>=2.0.45",
+    "statsmodels>=0.14.6",
+]
+
+[project.scripts]
+shopping-app-ds = "shopping_app_ds:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
